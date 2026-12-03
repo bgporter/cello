@@ -31,94 +31,99 @@ var NAVTREE =
         [ "Changed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md3", null ],
         [ "Fixed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md4", null ]
       ] ],
-      [ "1.7.1 * 2026-01-04", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md5", [
+      [ "1.8.0 * 2026-12-03", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md5", [
         [ "Added", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md6", null ],
         [ "Changed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md7", null ],
         [ "Fixed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md8", null ]
       ] ],
-      [ "1.7.0 * 2025-12-17", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md9", [
+      [ "1.7.1 * 2026-01-04", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md9", [
         [ "Added", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md10", null ],
         [ "Changed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md11", null ],
         [ "Fixed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md12", null ]
       ] ],
-      [ "1.6.0 * 2025-08-21", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md13", [
+      [ "1.7.0 * 2025-12-17", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md13", [
         [ "Added", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md14", null ],
         [ "Changed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md15", null ],
         [ "Fixed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md16", null ]
       ] ],
-      [ "1.5.0 * 2025-02-09", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md17", [
-        [ "Added", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md18", null ]
+      [ "1.6.0 * 2025-08-21", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md17", [
+        [ "Added", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md18", null ],
+        [ "Changed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md19", null ],
+        [ "Fixed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md20", null ]
       ] ],
-      [ "1.4.0 * 2024-05-01", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md19", null ],
-      [ "1.3.1 * 2024-03-29", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md20", null ],
-      [ "1.3.0 * 2024-03-02", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md21", [
+      [ "1.5.0 * 2025-02-09", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md21", [
         [ "Added", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md22", null ]
       ] ],
-      [ "1.2.0 * 2023-11-12", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md23", [
-        [ "Added", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md24", null ],
-        [ "Fixed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md25", null ]
+      [ "1.4.0 * 2024-05-01", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md23", null ],
+      [ "1.3.1 * 2024-03-29", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md24", null ],
+      [ "1.3.0 * 2024-03-02", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md25", [
+        [ "Added", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md26", null ]
       ] ],
-      [ "1.1.3 * 2023-03-18", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md26", [
-        [ "Fixed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md27", null ]
-      ] ],
-      [ "1.1.2 * 2023-03-16", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md28", [
+      [ "1.2.0 * 2023-11-12", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md27", [
+        [ "Added", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md28", null ],
         [ "Fixed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md29", null ]
       ] ],
-      [ "1.1.1 * 2023-03-14", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md30", [
+      [ "1.1.3 * 2023-03-18", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md30", [
         [ "Fixed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md31", null ]
       ] ],
-      [ "1.1.0 * 2023-02-19", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md32", [
-        [ "Added", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md33", null ]
+      [ "1.1.2 * 2023-03-16", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md32", [
+        [ "Fixed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md33", null ]
       ] ],
-      [ "1.0.1 * 2023-02-05", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md34", [
-        [ "Added", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md35", null ]
+      [ "1.1.1 * 2023-03-14", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md34", [
+        [ "Fixed", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md35", null ]
       ] ],
-      [ "1.0.0 * 2023-01-01", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md36", null ]
+      [ "1.1.0 * 2023-02-19", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md36", [
+        [ "Added", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md37", null ]
+      ] ],
+      [ "1.0.1 * 2023-02-05", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md38", [
+        [ "Added", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md39", null ]
+      ] ],
+      [ "1.0.0 * 2023-01-01", "md__c_h_a_n_g_e_l_o_g.html#autotoc_md40", null ]
     ] ],
     [ "Cello", "md__r_e_a_d_m_e.html", [
-      [ "tl;dr", "md__r_e_a_d_m_e.html#autotoc_md38", [
-        [ "Acknowledgements", "md__r_e_a_d_m_e.html#autotoc_md39", null ]
+      [ "tl;dr", "md__r_e_a_d_m_e.html#autotoc_md42", [
+        [ "Acknowledgements", "md__r_e_a_d_m_e.html#autotoc_md43", null ]
       ] ],
-      [ "Motivation and Overview", "md__r_e_a_d_m_e.html#autotoc_md40", [
-        [ "Confessions of a ValueTree Skeptic", "md__r_e_a_d_m_e.html#autotoc_md41", null ],
-        [ "cello", "md__r_e_a_d_m_e.html#autotoc_md42", null ]
+      [ "Motivation and Overview", "md__r_e_a_d_m_e.html#autotoc_md44", [
+        [ "Confessions of a <span class=\"tt\">ValueTree</span> Skeptic", "md__r_e_a_d_m_e.html#autotoc_md45", null ],
+        [ "cello", "md__r_e_a_d_m_e.html#autotoc_md46", null ]
       ] ],
-      [ "Values", "md__r_e_a_d_m_e.html#autotoc_md43", [
-        [ "VariantConverters", "md__r_e_a_d_m_e.html#autotoc_md44", null ],
-        [ "Validator Functions", "md__r_e_a_d_m_e.html#autotoc_md45", null ],
-        [ "Caching values", "md__r_e_a_d_m_e.html#autotoc_md46", null ],
-        [ "Forcing Update Callbacks", "md__r_e_a_d_m_e.html#autotoc_md47", null ],
-        [ "Excluding Listeners", "md__r_e_a_d_m_e.html#autotoc_md48", null ]
+      [ "Values", "md__r_e_a_d_m_e.html#autotoc_md47", [
+        [ "VariantConverters", "md__r_e_a_d_m_e.html#autotoc_md48", null ],
+        [ "Validator Functions", "md__r_e_a_d_m_e.html#autotoc_md49", null ],
+        [ "Caching values", "md__r_e_a_d_m_e.html#autotoc_md50", null ],
+        [ "Forcing Update Callbacks", "md__r_e_a_d_m_e.html#autotoc_md51", null ],
+        [ "Excluding Listeners", "md__r_e_a_d_m_e.html#autotoc_md52", null ]
       ] ],
-      [ "Objects", "md__r_e_a_d_m_e.html#autotoc_md49", [
-        [ "Creation Patterns: Creating vs Wrapping", "md__r_e_a_d_m_e.html#autotoc_md50", null ],
-        [ "Creating/Finding Objects in a Hierarchy", "md__r_e_a_d_m_e.html#autotoc_md51", null ],
-        [ "Working with Children", "md__r_e_a_d_m_e.html#autotoc_md52", [
-          [ "Adding Children", "md__r_e_a_d_m_e.html#autotoc_md53", null ],
-          [ "Removing Children", "md__r_e_a_d_m_e.html#autotoc_md54", null ],
-          [ "Finding Children", "md__r_e_a_d_m_e.html#autotoc_md55", null ],
-          [ "Moving / Sorting Children", "md__r_e_a_d_m_e.html#autotoc_md56", null ]
+      [ "Objects", "md__r_e_a_d_m_e.html#autotoc_md53", [
+        [ "Creation Patterns: Creating vs Wrapping", "md__r_e_a_d_m_e.html#autotoc_md54", null ],
+        [ "Creating/Finding Objects in a Hierarchy", "md__r_e_a_d_m_e.html#autotoc_md55", null ],
+        [ "Working with Children", "md__r_e_a_d_m_e.html#autotoc_md56", [
+          [ "Adding Children", "md__r_e_a_d_m_e.html#autotoc_md57", null ],
+          [ "Removing Children", "md__r_e_a_d_m_e.html#autotoc_md58", null ],
+          [ "Finding Children", "md__r_e_a_d_m_e.html#autotoc_md59", null ],
+          [ "Moving / Sorting Children", "md__r_e_a_d_m_e.html#autotoc_md60", null ]
         ] ],
-        [ "Database / Query", "md__r_e_a_d_m_e.html#autotoc_md57", [
-          [ "Query::Predicate", "md__r_e_a_d_m_e.html#autotoc_md58", null ],
-          [ "Query::Comparison", "md__r_e_a_d_m_e.html#autotoc_md59", null ],
-          [ "Object::find", "md__r_e_a_d_m_e.html#autotoc_md60", null ],
-          [ "Object::upsert and Object::upsertAll", "md__r_e_a_d_m_e.html#autotoc_md61", null ]
+        [ "Database / Query", "md__r_e_a_d_m_e.html#autotoc_md61", [
+          [ "Query::Predicate", "md__r_e_a_d_m_e.html#autotoc_md62", null ],
+          [ "Query::Comparison", "md__r_e_a_d_m_e.html#autotoc_md63", null ],
+          [ "Object::find", "md__r_e_a_d_m_e.html#autotoc_md64", null ],
+          [ "Object::upsert and Object::upsertAll", "md__r_e_a_d_m_e.html#autotoc_md65", null ]
         ] ],
-        [ "Undo/Redo", "md__r_e_a_d_m_e.html#autotoc_md62", null ],
-        [ "Change Callbacks", "md__r_e_a_d_m_e.html#autotoc_md63", [
-          [ "Property Changes", "md__r_e_a_d_m_e.html#autotoc_md64", null ],
-          [ "Child Changes", "md__r_e_a_d_m_e.html#autotoc_md65", null ],
-          [ "Tree Changes", "md__r_e_a_d_m_e.html#autotoc_md66", null ]
+        [ "Undo/Redo", "md__r_e_a_d_m_e.html#autotoc_md66", null ],
+        [ "Change Callbacks", "md__r_e_a_d_m_e.html#autotoc_md67", [
+          [ "Property Changes", "md__r_e_a_d_m_e.html#autotoc_md68", null ],
+          [ "Child Changes", "md__r_e_a_d_m_e.html#autotoc_md69", null ],
+          [ "Tree Changes", "md__r_e_a_d_m_e.html#autotoc_md70", null ]
         ] ],
-        [ "\"Pythonesque\" access", "md__r_e_a_d_m_e.html#autotoc_md67", null ],
-        [ "Persistence", "md__r_e_a_d_m_e.html#autotoc_md68", null ],
-        [ "Thread-safe Updates", "md__r_e_a_d_m_e.html#autotoc_md69", null ]
+        [ "\"Pythonesque\" access", "md__r_e_a_d_m_e.html#autotoc_md71", null ],
+        [ "Persistence", "md__r_e_a_d_m_e.html#autotoc_md72", null ],
+        [ "Thread-safe Updates", "md__r_e_a_d_m_e.html#autotoc_md73", null ]
       ] ],
-      [ "Missing Pieces", "md__r_e_a_d_m_e.html#autotoc_md70", null ],
-      [ "Unit Tests", "md__r_e_a_d_m_e.html#autotoc_md71", null ],
-      [ "Release Notes", "md__r_e_a_d_m_e.html#autotoc_md72", null ],
-      [ "License", "md__r_e_a_d_m_e.html#autotoc_md73", null ]
+      [ "Missing Pieces", "md__r_e_a_d_m_e.html#autotoc_md74", null ],
+      [ "Unit Tests", "md__r_e_a_d_m_e.html#autotoc_md75", null ],
+      [ "Release Notes", "md__r_e_a_d_m_e.html#autotoc_md76", null ],
+      [ "License", "md__r_e_a_d_m_e.html#autotoc_md77", null ]
     ] ],
     [ "Classes", "annotated.html", [
       [ "Class List", "annotated.html", "annotated_dup" ],
@@ -142,8 +147,9 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"structjuce_1_1_variant_converter_3_01std_1_1complex_3_01float_01_4_01_4.html"
+"structcello_1_1_ipc_server_properties.html#afecd8e693bfd80057659b786435022ca"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronization';
-var SYNCOFFMSG = 'click to enable panel synchronization';
+const SYNCONMSG = 'click to disable panel synchronization';
+const SYNCOFFMSG = 'click to enable panel synchronization';
+const LISTOFALLMEMBERS = 'List of all members';

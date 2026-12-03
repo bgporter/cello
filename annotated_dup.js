@@ -9,7 +9,6 @@ var annotated_dup =
       [ "Object", "classcello_1_1_object.html", "classcello_1_1_object" ],
       [ "Path", "classcello_1_1_path.html", "classcello_1_1_path" ],
       [ "Query", "classcello_1_1_query.html", "classcello_1_1_query" ],
-      [ "ScopedForceUpdater", "classcello_1_1_scoped_force_updater.html", null ],
       [ "Sync", "classcello_1_1_sync.html", "classcello_1_1_sync" ],
       [ "SyncController", "classcello_1_1_sync_controller.html", "classcello_1_1_sync_controller" ],
       [ "SyncData", "structcello_1_1_sync_data.html", null ],
@@ -20,8 +19,8 @@ var annotated_dup =
       [ "ValueBase", "classcello_1_1_value_base.html", "classcello_1_1_value_base" ]
     ] ],
     [ "juce", null, [
-      [ "VariantConverter< cello::IpcServerStatus >", "structjuce_1_1_variant_converter_3_01cello_1_1_ipc_server_status_01_4.html", null ],
-      [ "VariantConverter< std::complex< float > >", "structjuce_1_1_variant_converter_3_01std_1_1complex_3_01float_01_4_01_4.html", null ]
+      [ "VariantConverter&lt; cello::IpcServerStatus &gt;", "structjuce_1_1_variant_converter_3_01cello_1_1_ipc_server_status_01_4.html", null ],
+      [ "VariantConverter&lt; std::complex&lt; float &gt; &gt;", "structjuce_1_1_variant_converter_3_01std_1_1complex_3_01float_01_4_01_4.html", null ]
     ] ],
     [ "ObjectWithArea", "class_object_with_area.html", null ],
     [ "ObjectWithConversion", "class_object_with_conversion.html", null ],

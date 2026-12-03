@@ -36,7 +36,7 @@ var classcello_1_1_object =
     [ "remove", "classcello_1_1_object.html#a43cc2848d284422f9fa6ae24fc7f7ed6", null ],
     [ "remove", "classcello_1_1_object.html#adcd6547ac3a03479b2d7c55d44fef840", null ],
     [ "remove", "classcello_1_1_object.html#ab91a10de733ff8c8bc3fa3729fd036a0", null ],
-    [ "save", "classcello_1_1_object.html#a5162885cca204640f836e776fcdd1cb9", null ],
+    [ "save", "classcello_1_1_object.html#a91fdde49f5fb643947135a1c8c7f4229", null ],
     [ "setattr", "classcello_1_1_object.html#a39df4cb5bd79fd770ad23184d5ef8c87", null ],
     [ "setUndoManager", "classcello_1_1_object.html#a14e852dd0a299e2d72bf07dd8970b52a", null ],
     [ "sort", "classcello_1_1_object.html#a16f55b2f7ddbfa99ad014da938144f1b", null ],

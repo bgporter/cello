@@ -1,6 +1,6 @@
 var hierarchy =
 [
-    [ "cello::Value< T >::Cached", "classcello_1_1_value_1_1_cached.html", null ],
+    [ "cello::Value&lt; T &gt;::Cached", "classcello_1_1_value_1_1_cached.html", null ],
     [ "juce::InterprocessConnection", null, [
       [ "cello::IpcClient", "classcello_1_1_ipc_client.html", null ]
     ] ],
@@ -17,7 +17,6 @@ var hierarchy =
     ] ],
     [ "cello::Path", "classcello_1_1_path.html", null ],
     [ "cello::Query", "classcello_1_1_query.html", null ],
-    [ "cello::ScopedForceUpdater", "classcello_1_1_scoped_force_updater.html", null ],
     [ "cello::SyncController", "classcello_1_1_sync_controller.html", null ],
     [ "cello::SyncData", "structcello_1_1_sync_data.html", null ],
     [ "TestSuite", null, [
@@ -43,6 +42,6 @@ var hierarchy =
       [ "cello::IpcClient", "classcello_1_1_ipc_client.html", null ],
       [ "cello::Sync", "classcello_1_1_sync.html", null ]
     ] ],
-    [ "juce::VariantConverter< cello::IpcServerStatus >", "structjuce_1_1_variant_converter_3_01cello_1_1_ipc_server_status_01_4.html", null ],
-    [ "juce::VariantConverter< std::complex< float > >", "structjuce_1_1_variant_converter_3_01std_1_1complex_3_01float_01_4_01_4.html", null ]
+    [ "juce::VariantConverter&lt; cello::IpcServerStatus &gt;", "structjuce_1_1_variant_converter_3_01cello_1_1_ipc_server_status_01_4.html", null ],
+    [ "juce::VariantConverter&lt; std::complex&lt; float &gt; &gt;", "structjuce_1_1_variant_converter_3_01std_1_1complex_3_01float_01_4_01_4.html", null ]
 ];
