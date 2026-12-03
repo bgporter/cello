@@ -523,6 +523,20 @@ public:
                       expectEquals (oldChildIndex, -1);
                   }
                   expectEquals (list.getNumChildren (), 10);
+
+                  // inserting (not appending) still reports the correct index
+                  {
+                      Vec2 inserted { "point", 100.f, 200.f };
+                      list.insert (&inserted, 3);
+                      expectEquals (newChildIndex, 3);
+                      expectEquals (oldChildIndex, -1);
+                      Vec2 atFront { "point", 300.f, 400.f };
+                      list.insert (&atFront, 0);
+                      expectEquals (newChildIndex, 0);
+                      list.remove (0);
+                      list.remove (3);
+                  }
+                  expectEquals (list.getNumChildren (), 10);
                   // check the values
                   for (int i { 0 }; i < list.getNumChildren (); ++i)
                   {

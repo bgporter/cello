@@ -398,7 +398,13 @@ void Object::valueTreePropertyChanged (juce::ValueTree& treeWhosePropertyHasChan
 void Object::valueTreeChildAdded (juce::ValueTree& parentTree, juce::ValueTree& childTree)
 {
     if (parentTree == data && onChildAdded != nullptr)
-        onChildAdded (childTree, -1, data.indexOf (childTree));
+    {
+        // Appending is the common case, so check the last child before falling
+        // back to a linear search; otherwise appending n children is O(n^2).
+        const auto last  = data.getNumChildren () - 1;
+        const auto index = (last >= 0 && data.getChild (last) == childTree) ? last : data.indexOf (childTree);
+        onChildAdded (childTree, -1, index);
+    }
 }
 
 void Object::valueTreeChildRemoved (juce::ValueTree& parentTree, juce::ValueTree& childTree, int index)

@@ -11,6 +11,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 ### Fixed
 
+## 1.8.0 * 2026-12-03
+
+### Added
+
+- `Object::onChildrenCleared` callback, called when the last child of an Object is removed.
+- `Object::save()` takes an optional `juce::XmlElement::TextFormat` argument, used when saving as XML.
+
+### Changed
+
+- `ComputedValue::object` is now protected (was private) so subclasses can access it.
+
+### Fixed
+
+- `Object::onChildAdded` no longer does a linear search for the new child's index on every append. Appending n children to an Object with an `onChildAdded` callback was O(n^2) and got very slow on large lists.
+
 ## 1.7.1 * 2026-01-04
 
 ### Added
