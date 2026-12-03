@@ -68,6 +68,8 @@ Object& Object::operator= (const Object& rhs)
     // can't change this object's type by doing this.
     jassert (getType () == rhs.getType ());
     data.copyPropertiesAndChildrenFrom (rhs.data, getUndoManager ());
+    if (onTreeRedirected != nullptr)
+        onTreeRedirected ();
     return *this;
 }
 
@@ -312,14 +314,14 @@ juce::ValueTree Object::load (juce::File file, FileFormat format)
     return {};
 }
 
-juce::Result Object::save (juce::File file, FileFormat format) const
+juce::Result Object::save (juce::File file, FileFormat format, juce::XmlElement::TextFormat textFormat) const
 {
     if (format == FileFormat::xml)
     {
         auto res { file.create () };
         if (res.wasOk ())
         {
-            if (file.replaceWithText (data.toXmlString ()))
+            if (file.replaceWithText (data.toXmlString (textFormat)))
                 return juce::Result::ok ();
             res = juce::Result::fail ("Error writing to " + file.getFullPathName ());
         }
@@ -396,13 +398,24 @@ void Object::valueTreePropertyChanged (juce::ValueTree& treeWhosePropertyHasChan
 void Object::valueTreeChildAdded (juce::ValueTree& parentTree, juce::ValueTree& childTree)
 {
     if (parentTree == data && onChildAdded != nullptr)
-        onChildAdded (childTree, -1, data.indexOf (childTree));
+    {
+        // Appending is the common case, so check the last child before falling
+        // back to a linear search; otherwise appending n children is O(n^2).
+        const auto last  = data.getNumChildren () - 1;
+        const auto index = (last >= 0 && data.getChild (last) == childTree) ? last : data.indexOf (childTree);
+        onChildAdded (childTree, -1, index);
+    }
 }
 
 void Object::valueTreeChildRemoved (juce::ValueTree& parentTree, juce::ValueTree& childTree, int index)
 {
-    if (parentTree == data && onChildRemoved != nullptr)
-        onChildRemoved (childTree, index, -1);
+    if (parentTree == data)
+    {
+        if (onChildRemoved != nullptr)
+            onChildRemoved (childTree, index, -1);
+        if (data.getNumChildren () == 0 && onChildrenCleared != nullptr)
+            onChildrenCleared ();
+    }
 }
 
 void Object::valueTreeChildOrderChanged (juce::ValueTree& parentTree, int oldIndex, int newIndex)

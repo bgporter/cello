@@ -523,6 +523,20 @@ public:
                       expectEquals (oldChildIndex, -1);
                   }
                   expectEquals (list.getNumChildren (), 10);
+
+                  // inserting (not appending) still reports the correct index
+                  {
+                      Vec2 inserted { "point", 100.f, 200.f };
+                      list.insert (&inserted, 3);
+                      expectEquals (newChildIndex, 3);
+                      expectEquals (oldChildIndex, -1);
+                      Vec2 atFront { "point", 300.f, 400.f };
+                      list.insert (&atFront, 0);
+                      expectEquals (newChildIndex, 0);
+                      list.remove (0);
+                      list.remove (3);
+                  }
+                  expectEquals (list.getNumChildren (), 10);
                   // check the values
                   for (int i { 0 }; i < list.getNumChildren (); ++i)
                   {
@@ -678,6 +692,48 @@ public:
                       OneValue val { parent[i] };
                       expectEquals (val.getValue (), i);
                   }
+              });
+
+        test ("onChildrenCleared - direct clear",
+              [&] ()
+              {
+                  cello::Object list { "list", nullptr };
+                  for (int i { 0 }; i < 5; ++i)
+                  {
+                      Vec2 pt { "point", (float) i, (float) i };
+                      list.append (&pt);
+                  }
+                  expectEquals (list.getNumChildren (), 5);
+
+                  bool cleared { false };
+                  list.onChildrenCleared = [&cleared] () { cleared = true; };
+                  while (list.getNumChildren () > 0)
+                      list.remove (list.getNumChildren () - 1);
+                  expect (cleared);
+                  expectEquals (list.getNumChildren (), 0);
+              });
+
+        test ("onChildrenCleared - cross-object (listener receives when other clears)",
+              [&] ()
+              {
+                  cello::Object list { "list", nullptr };
+                  for (int i { 0 }; i < 5; ++i)
+                  {
+                      Vec2 pt { "point", (float) i, (float) i };
+                      list.append (&pt);
+                  }
+                  expectEquals (list.getNumChildren (), 5);
+
+                  cello::Object listCopy { list };
+                  bool listenerReceivedCleared { false };
+                  listCopy.onChildrenCleared = [&listenerReceivedCleared] () { listenerReceivedCleared = true; };
+
+                  while (list.getNumChildren () > 0)
+                      list.remove (list.getNumChildren () - 1);
+
+                  expect (listenerReceivedCleared);
+                  expectEquals (list.getNumChildren (), 0);
+                  expectEquals (listCopy.getNumChildren (), 0);
               });
     }
 
