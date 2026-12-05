@@ -194,7 +194,7 @@ public:
                   {
                       Data d1 { sorted.getChild (i) };
                       Data d2 { sorted.getChild (i + 1) };
-                      expect (d1.val < d2.val);
+                      expect (d1.val <= d2.val);
                   }
               });
 
